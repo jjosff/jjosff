@@ -1,33 +1,46 @@
-# Hi, I'm Jo 👋
+<div align="center">
 
-> Turning curiosity into code
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Hi,%20I'm%20Jo&fontSize=60&animation=fadeIn" width="100%"/>
 
-## 🧑‍💻 Who am I?
-A Computer Science / IT student at EELU, interested in **Cybersecurity**, **AI**, **Backend** and **Networking**.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Turning+curiosity+into+code;Cybersecurity+%7C+AI+%7C+Backend;Networking+%26+Network+Security;Always+learning%2C+always+building" alt="typing"/>
 
-## 🔭 Currently working on
-A **Space Invaders** game in C++ with OpenGL/GLUT.
+</div>
 
-## 🛠️ Tools & Skills
+## 🚀 About Me
+```python
+class Jo:
+    role      = "Computer Science / IT Student @ EELU"
+    interests = ["Cybersecurity", "AI", "Backend", "Networking"]
+    mindset   = "Break it, understand it, build it better"
+```
 
-**Languages & Frameworks**
+## ⚡ What I'm Up To
+- 🔐 Exploring how to keep networks secure
+- 🧠 Diving into the world of AI
+- ⚙️ Sharpening my backend skills
+- 🌱 Leveling up one commit at a time
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
+## 🛠️ Tech Arsenal
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,python,cpp,dotnet,git,github" alt="skills"/>
+</div>
 
-**Networking & Security**
+## 🌐 Networking & Security
+<div align="center">
 
-![Cisco](https://img.shields.io/badge/Cisco_Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Routing](https://img.shields.io/badge/Routing-005073?style=for-the-badge&logo=cisco&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Routing](https://img.shields.io/badge/Routing-005073?style=for-the-badge)
 ![Network Security](https://img.shields.io/badge/Network_Security-B22222?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-222222?style=for-the-badge)
+![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-222222?style=for-the-badge)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-6A0DAD?style=for-the-badge)
 
-**AI**
+</div>
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6A0DAD?style=for-the-badge)
+## 📫 Let's Connect
+<div align="center">
 
-## 📫 How to reach me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yoouzef)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%"/>
+
+</div>
