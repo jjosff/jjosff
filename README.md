@@ -1,36 +1,46 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=JO&fontSize=90&fontColor=36BCF7&animation=twinkling&desc=Cybersecurity%20%7C%20Networking%20%7C%20AI%20%7C%20Backend&descAlignY=75&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Hi,%20I'm%20Jo&fontSize=60&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=Turning+curiosity+into+code;Securing+networks%2C+one+packet+at+a+time;Break+it.+Understand+it.+Build+it+better." alt="typing"/>
-
-<a href="https://www.linkedin.com/in/yoouzef"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a>
-
-## 🛠️ Tech Arsenal
-
-<img src="https://skillicons.dev/icons?i=java,python,cpp,dotnet,git,github,vscode&theme=dark" alt="skills"/>
-
-## 🏆 Cisco Networking Academy
-
-| Certificate | Completed |
-|:--|:--:|
-| 🛡️ Ethical Hacker | Nov 2026 |
-| 🔐 Introduction to Cybersecurity | Nov 2026 |
-| 🌐 CCNA: Introduction to Networks | May 2026 |
-| 🎯 Network Technician Career Path Exam | Nov 2026 |
-| 🧱 Network Support and Security | Nov 2026 |
-| 🔧 Network Addressing and Basic Troubleshooting | Nov 2026 |
-| 🖧 Networking Devices and Initial Configuration | Nov 2026 |
-| 📡 Networking Basics | Nov 2026 |
-| 🐍 Python Essentials 1 | Nov 2026 |
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Turning+curiosity+into+code;Cybersecurity+%7C+AI+%7C+Backend;Networking+%26+Network+Security;Always+learning%2C+always+building" alt="typing"/>
 
 </div>
 
-## 🚀 Featured Project
+## 🚀 About Me
+```python
+class Jo:
+    role      = "Computer Science / IT Student @ EELU"
+    interests = ["Cybersecurity", "AI", "Backend", "Networking"]
+    mindset   = "Break it, understand it, build it better"
+```
 
-### 👾 [Space Invaders](https://github.com/jjosff/Space-Invaders)
-A C++ / OpenGL team project with boss fights, homing missiles and destructible shelters.
+## ⚡ What I'm Up To
+- 🔐 Exploring how to keep networks secure
+- 🧠 Diving into the world of AI
+- ⚙️ Sharpening my backend skills
+- 🌱 Leveling up one commit at a time
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,100:302b63&height=120&section=footer" width="100%"/>
+## 🛠️ Tech Arsenal
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,python,cpp,dotnet,git,github" alt="skills"/>
+</div>
 
-![Uploading header.svg…]()
+## 🌐 Networking & Security
+<div align="center">
+
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Routing](https://img.shields.io/badge/Routing-005073?style=for-the-badge)
+![Network Security](https://img.shields.io/badge/Network_Security-B22222?style=for-the-badge)
+![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-222222?style=for-the-badge)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-6A0DAD?style=for-the-badge)
+
+</div>
+
+## 📫 Let's Connect
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yoouzef)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%"/>
+
+</div>
