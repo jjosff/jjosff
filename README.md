@@ -1,30 +1,33 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&text=JO%20%7C%20DEVELOPER&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Turning%20Curiosity%20Into%20Code&descAlignY=55&descSize=17" width="100%" />
+<img src="./header.svg" width="100%" alt="Jo Animated Developer Header"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Cybersecurity+%26+Network+Security;Backend+Development;Exploring+Artificial+Intelligence;Always+Learning.+Always+Building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Cybersecurity+%7C+Network+Security;Computer+Science+Student+%40+EELU;Backend+Development+%7C+AI;Learning.+Building.+Breaking.+Improving." alt="Typing Animation"/>
 
 <br/><br/>
 
-<a href="https://github.com/jiosff">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/yoouzef/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
+<img src="https://img.shields.io/badge/Projects-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=jiosff&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=36BCF7&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">01 / ABOUT ME</h2>
 
 ```python
 class Jo:
@@ -33,120 +36,181 @@ class Jo:
         self.name = "Jo"
         self.role = "Computer Science / IT Student @ EELU"
 
-        self.interests = [
+        self.focus = [
             "Cybersecurity",
-            "Network Security",
+            "Networking",
             "Artificial Intelligence",
             "Backend Development"
         ]
 
         self.mindset = "Break it. Understand it. Build it better."
 
-    def say_hello(self):
-        return "Welcome to my GitHub!"
+    def introduce(self):
+        return "Turning curiosity into code."
+
+me = Jo()
 ```
 
-I'm passionate about technology, problem-solving, and understanding how things work behind the scenes.
+I'm a Computer Science / IT student interested in understanding technology from the inside out.
 
-My interests revolve around software development, networking, cybersecurity, and artificial intelligence.
+My journey revolves around cybersecurity, networking, software development, and artificial intelligence.
 
-I believe in learning through experimentation, building practical projects, and continuously improving my technical skills.
+I enjoy exploring how systems work, solving technical problems, and turning knowledge into practical experience.
 
-## ⚡ What I'm Working On
+---
 
-- 🔐 Exploring Cybersecurity and Network Security.
-- 🌐 Learning Networking, Routing, and Switching.
-- 🤖 Exploring Artificial Intelligence and its applications.
-- ⚙️ Improving my Backend Development skills.
-- 🧠 Strengthening programming and problem-solving fundamentals.
-- 🚀 Learning by building and experimenting with new technologies.
+<h2 align="center">02 / CURRENT OPERATIONS</h2>
 
-## 🛠️ Tech Arsenal
+<table>
+<tr>
+<td width="50%">
 
-### 💻 Programming Languages
+**01 — Cybersecurity**
+
+- Network Security
+- Ethical Hacking
+- Security Fundamentals
+
+</td>
+<td width="50%">
+
+**02 — Networking**
+
+- Routing & Switching
+- Cisco Technologies
+- Network Troubleshooting
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**03 — Development**
+
+- Python
+- Java
+- C++
+- C# / .NET
+
+</td>
+<td width="50%">
+
+**04 — Exploration**
+
+- Artificial Intelligence
+- Backend Development
+- Problem Solving
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">03 / TECH STACK</h2>
+
+<h3 align="center">Programming Languages</h3>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,cs" alt="Programming Languages"/>
-
+<img src="https://skillicons.dev/icons?i=python,java,cpp,cs&theme=dark" />
 </div>
 
-### 🔧 Tools & Technologies
+<h3 align="center">Frameworks & Development Tools</h3>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,dotnet,visualstudio,vscode" alt="Development Tools"/>
-
+<img src="https://skillicons.dev/icons?i=dotnet,git,github,visualstudio,vscode&theme=dark" />
 </div>
 
-### 🌐 Networking & Security
+<h3 align="center">Networking & Security</h3>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
-<img src="https://img.shields.io/badge/Networking-005073?style=for-the-badge" alt="Networking"/>
-<img src="https://img.shields.io/badge/Network_Security-B22222?style=for-the-badge" alt="Network Security"/>
-<img src="https://img.shields.io/badge/Ethical_Hacking-222222?style=for-the-badge" alt="Ethical Hacking"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-6A0DAD?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/CISCO-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/NETWORKING-0D6E9E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NETWORK_SECURITY-B22222?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ETHICAL_HACKING-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-7654D6?style=for-the-badge&logo=openai&logoColor=white"/>
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center">04 / GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=jiosff&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiosff&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=jiosff&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jiosff&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=A78BFA&currStreakLabel=36BCF7" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🎯 My Philosophy
+<h2 align="center">05 / CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
 
-### Learn. Experiment. Build. Improve.
-
-*"The best way to understand technology is to build with it, break it, and learn why it works."*
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=36bcf7&line=a78bfa&point=34d399&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Graph"/>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+<h2 align="center">06 / CERTIFICATIONS & LEARNING</h2>
 
 <div align="center">
 
-I'm always interested in connecting with developers, technology enthusiasts, and people passionate about cybersecurity and software development.
+<img src="./certs.svg" width="100%" alt="Certifications"/>
+
+</div>
+
+---
+
+<h2 align="center">07 / MY PHILOSOPHY</h2>
+
+<div align="center">
+
+### THINK DEEPER. BUILD SMARTER.
+
+```text
+01. Stay Curious.
+02. Understand The Fundamentals.
+03. Experiment Without Fear.
+04. Learn From Every Failure.
+05. Build Something Meaningful.
+```
+
+**"Break it. Understand it. Build it better."**
+
+</div>
+
+---
+
+<h2 align="center">08 / LET'S CONNECT</h2>
+
+<div align="center">
+
+Interested in technology, cybersecurity, networking, and software development?
+
+Let's connect and exchange knowledge.
 
 <br/>
 
 <a href="https://www.linkedin.com/in/yoouzef/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT_WITH_ME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://github.com/jiosff">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW_ME-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060914,50:171336,100:203A43&height=130&section=footer" width="100%"/>
 
 </div>
